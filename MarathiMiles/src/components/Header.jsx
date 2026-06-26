@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { useNavigate, useLocation } from "react-router-dom";
 import "./Header.css";
-import Chatbot from "./Chatbot";
 
 const Header = () => {
   const navigate = useNavigate();
@@ -122,7 +121,6 @@ const Header = () => {
         </section>
       )}
 
-      <Chatbot />
     </>
   );
 };

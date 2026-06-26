@@ -3,44 +3,102 @@
     "id": 1,
     "name": "Alibaug",
     "location": "Raigad, Maharashtra",
-    "category": ["beach"],
-    "interests": ["Beaches", "Fort", "Water Sports"],
+    "category": [
+      "beach"
+    ],
+    "interests": [
+      "Beaches",
+      "Forts",
+      "Water Sports"
+    ],
     "budget": "mid-range",
     "duration": "1-2 days",
-    "recommendedFor": ["friends", "couple", "family"],
-    "suitableAgeGroups": ["18-30", "30-50", "50+"],
-    "suitableTravelGroups": ["Friends", "Couple", "Family"],
-    "tripTypeTags": ["Relaxing", "Adventure", "Beach"],
-    "interestTags": ["Beaches", "Fort", "Water Sports", "Photography", "Food"],
+    "recommendedFor": [
+      "friends",
+      "couple",
+      "family"
+    ],
+    "suitableAgeGroups": [
+      "18-30",
+      "30-50",
+      "50+"
+    ],
+    "suitableTravelGroups": [
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "tripTypeTags": [
+      "Relaxing",
+      "Adventure",
+      "Beach"
+    ],
+    "interestTags": [
+      "Beaches",
+      "Forts",
+      "Water Sports",
+      "Photography",
+      "Food"
+    ],
     "budgetCompatibility": "mid-range",
-    "durationCompatibility": ["1 Day", "2-3 Days"],
-    "moodCompatibility": ["happy", "excited"],
-    "accessibility": ["road", "ferry"],
+    "durationCompatibility": [
+      "1 Day",
+      "2-3 Days"
+    ],
+    "moodCompatibility": [
+      "happy",
+      "excited"
+    ],
+    "accessibility": [
+      "road",
+      "ferry"
+    ],
     "bestSeason": "Oct–Feb",
-    "moodTags": ["happy", "excited"],
-    "highlights": ["Kolaba Fort", "Alibaug Beach", "Kashid Beach nearby"],
+    "moodTags": [
+      "happy",
+      "excited"
+    ],
+    "highlights": [
+      "Kolaba Fort",
+      "Alibaug Beach",
+      "Kashid Beach nearby"
+    ],
     "description": "Coastal town with beaches, forts and watersport options.",
     "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&h=400&fit=crop",
-    "coordinates": { "lat": 18.6414, "lng": 72.8722 },
+    "coordinates": {
+      "lat": 18.6414,
+      "lng": 72.8722
+    },
     "baseBudget": 8500,
     "transportOptions": [
       {
         "mode": "Train",
         "costPerKm": 2,
         "durationPer100Km": 2,
-        "features": ["Comfortable seating", "Food available", "Scenic route"]
+        "features": [
+          "Comfortable seating",
+          "Food available",
+          "Scenic route"
+        ]
       },
       {
         "mode": "Bus",
         "costPerKm": 1.5,
         "durationPer100Km": 2.5,
-        "features": ["Direct service", "Comfortable"]
+        "features": [
+          "Direct service",
+          "Comfortable"
+        ]
       },
       {
         "mode": "Car",
         "costPerKm": 8,
         "durationPer100Km": 1.8,
-        "features": ["Flexible timing", "Private", "Door-to-door"]
+        "features": [
+          "Flexible timing",
+          "Private",
+          "Door-to-door"
+        ]
       }
     ],
     "detailedHighlights": [
@@ -92,44 +150,103 @@
     "id": 2,
     "name": "Matheran",
     "location": "Raigad, Maharashtra",
-    "category": ["hill-station", "nature", "relaxing"],
-    "interests": ["Nature", "Scenic Views", "Trekking"],
+    "category": [
+      "hill-station",
+      "nature",
+      "relaxing"
+    ],
+    "interests": [
+      "Nature",
+      "Scenic Views",
+      "Trekking"
+    ],
     "budget": "budget",
     "duration": "1-2 days",
-    "recommendedFor": ["solo", "couple", "family"],
-    "suitableAgeGroups": ["18-30", "30-50", "50+"],
-    "suitableTravelGroups": ["Solo", "Couple", "Family"],
-    "tripTypeTags": ["Relaxing", "Nature", "Peaceful"],
-    "interestTags": ["Nature", "Scenic Views", "Trekking", "Photography"],
+    "recommendedFor": [
+      "solo",
+      "couple",
+      "family"
+    ],
+    "suitableAgeGroups": [
+      "18-30",
+      "30-50",
+      "50+"
+    ],
+    "suitableTravelGroups": [
+      "Solo",
+      "Couple",
+      "Family"
+    ],
+    "tripTypeTags": [
+      "Relaxing",
+      "Nature",
+      "Peaceful"
+    ],
+    "interestTags": [
+      "Nature",
+      "Scenic Views",
+      "Trekking",
+      "Photography"
+    ],
     "budgetCompatibility": "budget",
-    "durationCompatibility": ["1 Day", "2-3 Days"],
-    "moodCompatibility": ["calm", "sad", "happy"],
-    "accessibility": ["road"],
+    "durationCompatibility": [
+      "1 Day",
+      "2-3 Days"
+    ],
+    "moodCompatibility": [
+      "calm",
+      "sad",
+      "happy"
+    ],
+    "accessibility": [
+      "road"
+    ],
     "bestSeason": "Oct–May",
-    "moodTags": ["calm", "sad", "happy"],
-    "highlights": ["Echo Point", "Charlotte Lake", "Toy Train"],
+    "moodTags": [
+      "calm",
+      "sad",
+      "happy"
+    ],
+    "highlights": [
+      "Echo Point",
+      "Charlotte Lake",
+      "Toy Train"
+    ],
     "description": "Vehicle-free hill station ideal for peaceful walks and viewpoints.",
     "image": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600&h=400&fit=crop",
-    "coordinates": { "lat": 18.9822, "lng": 73.2687 },
+    "coordinates": {
+      "lat": 18.9822,
+      "lng": 73.2687
+    },
     "baseBudget": 6000,
     "transportOptions": [
       {
         "mode": "Train",
         "costPerKm": 2.5,
         "durationPer100Km": 2.2,
-        "features": ["Toy train experience", "Scenic route", "Heritage ride"]
+        "features": [
+          "Toy train experience",
+          "Scenic route",
+          "Heritage ride"
+        ]
       },
       {
         "mode": "Bus",
         "costPerKm": 1.8,
         "durationPer100Km": 2.8,
-        "features": ["Direct service", "Comfortable"]
+        "features": [
+          "Direct service",
+          "Comfortable"
+        ]
       },
       {
         "mode": "Car",
         "costPerKm": 9,
         "durationPer100Km": 2,
-        "features": ["Flexible timing", "Private vehicle"]
+        "features": [
+          "Flexible timing",
+          "Private vehicle"
+        ]
       }
     ],
     "detailedHighlights": [
@@ -181,44 +298,105 @@
     "id": 3,
     "name": "Lonavala",
     "location": "Pune, Maharashtra",
-    "category": ["hill-station", "nature", "adventure"],
-    "interests": ["Nature", "Waterfalls", "Weekend Getaway"],
+    "category": [
+      "hill-station",
+      "nature",
+      "adventure"
+    ],
+    "interests": [
+      "Nature",
+      "Waterfalls",
+      "Weekend Getaway"
+    ],
     "budget": "budget",
     "duration": "1-2 days",
-    "recommendedFor": ["friends", "family"],
-    "suitableAgeGroups": ["18-30", "30-50", "50+"],
-    "suitableTravelGroups": ["Friends", "Family", "Couple", "Solo"],
-    "tripTypeTags": ["Relaxing", "Adventure", "Nature"],
-    "interestTags": ["Nature", "Waterfalls", "Weekend Getaway", "Photography", "Food"],
+    "recommendedFor": [
+      "friends",
+      "family"
+    ],
+    "suitableAgeGroups": [
+      "18-30",
+      "30-50",
+      "50+"
+    ],
+    "suitableTravelGroups": [
+      "Friends",
+      "Family",
+      "Couple",
+      "Solo"
+    ],
+    "tripTypeTags": [
+      "Relaxing",
+      "Adventure",
+      "Nature"
+    ],
+    "interestTags": [
+      "Nature",
+      "Waterfalls",
+      "Weekend Getaway",
+      "Photography",
+      "Food"
+    ],
     "budgetCompatibility": "budget",
-    "durationCompatibility": ["1 Day", "2-3 Days"],
-    "moodCompatibility": ["happy", "excited", "calm"],
-    "accessibility": ["road"],
+    "durationCompatibility": [
+      "1 Day",
+      "2-3 Days"
+    ],
+    "moodCompatibility": [
+      "happy",
+      "excited",
+      "calm"
+    ],
+    "accessibility": [
+      "road"
+    ],
     "bestSeason": "All year (monsoon is beautiful)",
-    "moodTags": ["happy", "excited", "calm"],
-    "highlights": ["Bhushi Dam", "Tiger's Leap", "Kune Falls"],
+    "moodTags": [
+      "happy",
+      "excited",
+      "calm"
+    ],
+    "highlights": [
+      "Bhushi Dam",
+      "Tiger's Leap",
+      "Kune Falls"
+    ],
     "description": "Popular weekend hill station with easy access from Mumbai/Pune.",
     "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600&h=400&fit=crop",
-    "coordinates": { "lat": 18.7480, "lng": 73.4072 },
+    "coordinates": {
+      "lat": 18.748,
+      "lng": 73.4072
+    },
     "baseBudget": 7000,
     "transportOptions": [
       {
         "mode": "Train",
         "costPerKm": 2.2,
         "durationPer100Km": 1.8,
-        "features": ["Frequent service", "Comfortable", "Scenic route"]
+        "features": [
+          "Frequent service",
+          "Comfortable",
+          "Scenic route"
+        ]
       },
       {
         "mode": "Bus",
         "costPerKm": 1.6,
         "durationPer100Km": 2.2,
-        "features": ["Direct buses", "Economical"]
+        "features": [
+          "Direct buses",
+          "Economical"
+        ]
       },
       {
         "mode": "Car",
         "costPerKm": 7,
         "durationPer100Km": 1.5,
-        "features": ["Flexible stops", "Private", "Road trip experience"]
+        "features": [
+          "Flexible stops",
+          "Private",
+          "Road trip experience"
+        ]
       }
     ],
     "detailedHighlights": [
@@ -270,38 +448,92 @@
     "id": 4,
     "name": "Mahabaleshwar",
     "location": "Satara, Maharashtra",
-    "category": ["hill-station", "nature"],
-    "interests": ["Hiking", "Strawberry Farms", "Viewpoints", "Temples"],
+    "category": [
+      "hill-station",
+      "nature"
+    ],
+    "interests": [
+      "Hiking",
+      "Strawberry Farms",
+      "Viewpoints",
+      "Temples"
+    ],
     "budget": "mid-range",
     "duration": "2-3 days",
-    "recommendedFor": ["couple", "family"],
-    "suitableAgeGroups": ["18-30", "30-50", "50+"],
-    "suitableTravelGroups": ["Couple", "Family"],
-    "tripTypeTags": ["Relaxing", "Nature", "Cultural"],
-    "interestTags": ["Hiking", "Strawberry Farms", "Viewpoints", "Temples", "Food"],
+    "recommendedFor": [
+      "couple",
+      "family"
+    ],
+    "suitableAgeGroups": [
+      "18-30",
+      "30-50",
+      "50+"
+    ],
+    "suitableTravelGroups": [
+      "Couple",
+      "Family"
+    ],
+    "tripTypeTags": [
+      "Relaxing",
+      "Nature",
+      "Cultural"
+    ],
+    "interestTags": [
+      "Hiking",
+      "Strawberry Farms",
+      "Viewpoints",
+      "Temples",
+      "Food"
+    ],
     "budgetCompatibility": "mid-range",
-    "durationCompatibility": ["2-3 Days", "3-5 Days"],
-    "moodCompatibility": ["calm", "romantic", "happy"],
-    "accessibility": ["road"],
+    "durationCompatibility": [
+      "2-3 Days",
+      "3-5 Days"
+    ],
+    "moodCompatibility": [
+      "calm",
+      "romantic",
+      "happy"
+    ],
+    "accessibility": [
+      "road"
+    ],
     "bestSeason": "Oct–May",
-    "moodTags": ["calm", "romantic"],
-    "highlights": ["Arthur's Seat", "Venna Lake", "Strawberry Farms", "Mapro Garden"],
+    "moodTags": [
+      "calm",
+      "romantic"
+    ],
+    "highlights": [
+      "Arthur's Seat",
+      "Venna Lake",
+      "Strawberry Farms",
+      "Mapro Garden"
+    ],
     "description": "Queen of hill stations with strawberry farms and panoramic views.",
-    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&h=400&fit=crop",
-    "coordinates": { "lat": 17.9213, "lng": 73.6581 },
+    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/ab/40/f8/very-beautiful-hill-station.jpg?w=1200&h=-1&s=1",
+    "coordinates": {
+      "lat": 17.9213,
+      "lng": 73.6581
+    },
     "baseBudget": 9500,
     "transportOptions": [
       {
         "mode": "Bus",
         "costPerKm": 1.5,
         "durationPer100Km": 3,
-        "features": ["Direct service", "Scenic"]
+        "features": [
+          "Direct service",
+          "Scenic"
+        ]
       },
       {
         "mode": "Car",
         "costPerKm": 8,
         "durationPer100Km": 2.5,
-        "features": ["Comfortable", "Flexible"]
+        "features": [
+          "Comfortable",
+          "Flexible"
+        ]
       }
     ],
     "detailedHighlights": [
@@ -323,38 +555,89 @@
     "id": 5,
     "name": "Ajanta Caves",
     "location": "Aurangabad, Maharashtra",
-    "category": ["historical", "cultural"],
-    "interests": ["Ancient Art", "Buddhist Monuments", "History", "Photography"],
+    "category": [
+      "historical",
+      "cultural"
+    ],
+    "interests": [
+      "Ancient Art",
+      "Buddhist Monuments",
+      "History",
+      "Photography"
+    ],
     "budget": "budget",
     "duration": "1 day",
-    "recommendedFor": ["friends", "family"],
-    "suitableAgeGroups": ["18-30", "30-50", "50+"],
-    "suitableTravelGroups": ["Friends", "Family"],
-    "tripTypeTags": ["Cultural", "Historical", "Educational"],
-    "interestTags": ["Ancient Art", "Buddhist Monuments", "History", "Photography"],
+    "recommendedFor": [
+      "friends",
+      "family"
+    ],
+    "suitableAgeGroups": [
+      "18-30",
+      "30-50",
+      "50+"
+    ],
+    "suitableTravelGroups": [
+      "Friends",
+      "Family"
+    ],
+    "tripTypeTags": [
+      "Cultural",
+      "Historical",
+      "Educational"
+    ],
+    "interestTags": [
+      "Ancient Art",
+      "Buddhist Monuments",
+      "History",
+      "Photography"
+    ],
     "budgetCompatibility": "budget",
-    "durationCompatibility": ["1 Day"],
-    "moodCompatibility": ["calm", "curious", "happy"],
-    "accessibility": ["road", "train"],
+    "durationCompatibility": [
+      "1 Day"
+    ],
+    "moodCompatibility": [
+      "calm",
+      "curious",
+      "happy"
+    ],
+    "accessibility": [
+      "road",
+      "train"
+    ],
     "bestSeason": "Oct–Mar",
-    "moodTags": ["calm", "curious"],
-    "highlights": ["UNESCO World Heritage Site", "Ancient Buddhist caves", "Rock-cut architecture"],
+    "moodTags": [
+      "calm",
+      "curious"
+    ],
+    "highlights": [
+      "UNESCO World Heritage Site",
+      "Ancient Buddhist caves",
+      "Rock-cut architecture"
+    ],
     "description": "UNESCO World Heritage site with ancient Buddhist cave paintings and sculptures.",
     "image": "https://images.unsplash.com/photo-1587135941948-670b381f08ce?w=600&h=400&fit=crop",
-    "coordinates": { "lat": 20.5517, "lng": 75.7033 },
+    "coordinates": {
+      "lat": 20.5517,
+      "lng": 75.7033
+    },
     "baseBudget": 5500,
     "transportOptions": [
       {
         "mode": "Train",
         "costPerKm": 2.5,
         "durationPer100Km": 2,
-        "features": ["Direct trains", "Comfortable"]
+        "features": [
+          "Direct trains",
+          "Comfortable"
+        ]
       },
       {
         "mode": "Bus",
         "costPerKm": 1.8,
         "durationPer100Km": 2.2,
-        "features": ["Regular service"]
+        "features": [
+          "Regular service"
+        ]
       }
     ],
     "detailedHighlights": [
@@ -370,38 +653,91 @@
     "id": 6,
     "name": "Tarkarli Beach",
     "location": "Sindhudurg, Maharashtra",
-    "category": ["beach", "adventure"],
-    "interests": ["Scuba Diving", "Snorkeling", "Water Sports", "Marine Life"],
+    "category": [
+      "beach",
+      "adventure"
+    ],
+    "interests": [
+      "Scuba Diving",
+      "Snorkeling",
+      "Water Sports",
+      "Marine Life"
+    ],
     "budget": "luxury",
     "duration": "2-3 days",
-    "recommendedFor": ["friends", "couple"],
-    "suitableAgeGroups": ["18-30", "30-50"],
-    "suitableTravelGroups": ["Friends", "Couple"],
-    "tripTypeTags": ["Adventure", "Beach", "Water Sports"],
-    "interestTags": ["Scuba Diving", "Snorkeling", "Water Sports", "Marine Life", "Photography"],
+    "recommendedFor": [
+      "friends",
+      "couple"
+    ],
+    "suitableAgeGroups": [
+      "18-30",
+      "30-50"
+    ],
+    "suitableTravelGroups": [
+      "Friends",
+      "Couple"
+    ],
+    "tripTypeTags": [
+      "Adventure",
+      "Beach",
+      "Water Sports"
+    ],
+    "interestTags": [
+      "Scuba Diving",
+      "Snorkeling",
+      "Water Sports",
+      "Marine Life",
+      "Photography"
+    ],
     "budgetCompatibility": "luxury",
-    "durationCompatibility": ["2-3 Days", "3-5 Days"],
-    "moodCompatibility": ["excited", "adventurous", "happy"],
-    "accessibility": ["road", "ferry"],
+    "durationCompatibility": [
+      "2-3 Days",
+      "3-5 Days"
+    ],
+    "moodCompatibility": [
+      "excited",
+      "adventurous",
+      "happy"
+    ],
+    "accessibility": [
+      "road",
+      "ferry"
+    ],
     "bestSeason": "Oct–May",
-    "moodTags": ["excited", "adventurous"],
-    "highlights": ["Malvan Marine Sanctuary", "Scuba diving", "Beautiful beaches", "Seafood"],
+    "moodTags": [
+      "excited",
+      "adventurous"
+    ],
+    "highlights": [
+      "Malvan Marine Sanctuary",
+      "Scuba diving",
+      "Beautiful beaches",
+      "Seafood"
+    ],
     "description": "Paradise for water sports enthusiasts with pristine beaches and marine life.",
-    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&h=400&fit=crop",
-    "coordinates": { "lat": 16.0364, "lng": 73.4667 },
+    "image": "https://images.unsplash.com/photo-1544551763-77efkb43b928?w=600&h=400&fit=crop",
+    "coordinates": {
+      "lat": 16.0364,
+      "lng": 73.4667
+    },
     "baseBudget": 15000,
     "transportOptions": [
       {
         "mode": "Car",
         "costPerKm": 10,
         "durationPer100Km": 3,
-        "features": ["Scenic coastal drive", "Private"]
+        "features": [
+          "Scenic coastal drive",
+          "Private"
+        ]
       },
       {
         "mode": "Bus",
         "costPerKm": 2,
         "durationPer100Km": 4,
-        "features": ["Long journey"]
+        "features": [
+          "Long journey"
+        ]
       }
     ],
     "detailedHighlights": [
@@ -423,38 +759,90 @@
     "id": 7,
     "name": "Panchgani",
     "location": "Satara, Maharashtra",
-    "category": ["hill-station", "nature"],
-    "interests": ["Table Land", "Caves", "Hiking", "Education"],
+    "category": [
+      "hill-station",
+      "nature"
+    ],
+    "interests": [
+      "Table Land",
+      "Caves",
+      "Hiking",
+      "Education"
+    ],
     "budget": "budget",
     "duration": "1-2 days",
-    "recommendedFor": ["family", "students"],
-    "suitableAgeGroups": ["18-30", "30-50", "50+"],
-    "suitableTravelGroups": ["Family", "Students"],
-    "tripTypeTags": ["Relaxing", "Nature", "Educational"],
-    "interestTags": ["Table Land", "Caves", "Hiking", "Education", "Food"],
+    "recommendedFor": [
+      "family",
+      "students"
+    ],
+    "suitableAgeGroups": [
+      "18-30",
+      "30-50",
+      "50+"
+    ],
+    "suitableTravelGroups": [
+      "Family",
+      "Students"
+    ],
+    "tripTypeTags": [
+      "Relaxing",
+      "Nature",
+      "Educational"
+    ],
+    "interestTags": [
+      "Table Land",
+      "Caves",
+      "Hiking",
+      "Education",
+      "Food"
+    ],
     "budgetCompatibility": "budget",
-    "durationCompatibility": ["1 Day", "2-3 Days"],
-    "moodCompatibility": ["calm", "peaceful", "happy"],
-    "accessibility": ["road"],
+    "durationCompatibility": [
+      "1 Day",
+      "2-3 Days"
+    ],
+    "moodCompatibility": [
+      "calm",
+      "peaceful",
+      "happy"
+    ],
+    "accessibility": [
+      "road"
+    ],
     "bestSeason": "Oct–May",
-    "moodTags": ["calm", "peaceful"],
-    "highlights": ["Table Land viewpoint", "Sydney Point", "Parsi Point", "Dhom Dam"],
+    "moodTags": [
+      "calm",
+      "peaceful"
+    ],
+    "highlights": [
+      "Table Land viewpoint",
+      "Sydney Point",
+      "Parsi Point",
+      "Dhom Dam"
+    ],
     "description": "Educational hub with stunning viewpoints and peaceful atmosphere.",
-    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&h=400&fit=crop",
-    "coordinates": { "lat": 17.9244, "lng": 73.8217 },
+    "image": "https://s7ap1.scene7.com/is/image/incredibleindia/pratapgarh-fort-mahabaleshwar-maharashtra-1-attr-nearby?qlt=82&ts=1726668880856",
+    "coordinates": {
+      "lat": 17.9244,
+      "lng": 73.8217
+    },
     "baseBudget": 4500,
     "transportOptions": [
       {
         "mode": "Bus",
         "costPerKm": 1.2,
         "durationPer100Km": 2.5,
-        "features": ["Regular service"]
+        "features": [
+          "Regular service"
+        ]
       },
       {
         "mode": "Car",
         "costPerKm": 6,
         "durationPer100Km": 2,
-        "features": ["Comfortable"]
+        "features": [
+          "Comfortable"
+        ]
       }
     ],
     "detailedHighlights": [
@@ -476,38 +864,89 @@
     "id": 8,
     "name": "Ellora Caves",
     "location": "Aurangabad, Maharashtra",
-    "category": ["historical", "cultural"],
-    "interests": ["Rock-cut Architecture", "Hindu Temples", "Buddhist Caves", "History"],
+    "category": [
+      "historical",
+      "cultural"
+    ],
+    "interests": [
+      "Rock-cut Architecture",
+      "Hindu Temples",
+      "Buddhist Caves",
+      "History"
+    ],
     "budget": "budget",
     "duration": "1 day",
-    "recommendedFor": ["friends", "family"],
-    "suitableAgeGroups": ["18-30", "30-50", "50+"],
-    "suitableTravelGroups": ["Friends", "Family"],
-    "tripTypeTags": ["Cultural", "Historical", "Educational"],
-    "interestTags": ["Rock-cut Architecture", "Hindu Temples", "Buddhist Caves", "History", "Photography"],
+    "recommendedFor": [
+      "friends",
+      "family"
+    ],
+    "suitableAgeGroups": [
+      "18-30",
+      "30-50",
+      "50+"
+    ],
+    "suitableTravelGroups": [
+      "Friends",
+      "Family"
+    ],
+    "tripTypeTags": [
+      "Cultural",
+      "Historical",
+      "Educational"
+    ],
+    "interestTags": [
+      "Rock-cut Architecture",
+      "Hindu Temples",
+      "Buddhist Caves",
+      "History",
+      "Photography"
+    ],
     "budgetCompatibility": "budget",
-    "durationCompatibility": ["1 Day"],
-    "moodCompatibility": ["curious", "calm", "inspired"],
-    "accessibility": ["road", "train"],
+    "durationCompatibility": [
+      "1 Day"
+    ],
+    "moodCompatibility": [
+      "curious",
+      "calm",
+      "inspired"
+    ],
+    "accessibility": [
+      "road",
+      "train"
+    ],
     "bestSeason": "Oct–Mar",
-    "moodTags": ["curious", "inspired"],
-    "highlights": ["Kailasa Temple", "UNESCO site", "Ancient rock-cut architecture"],
+    "moodTags": [
+      "curious",
+      "inspired"
+    ],
+    "highlights": [
+      "Kailasa Temple",
+      "UNESCO site",
+      "Ancient rock-cut architecture"
+    ],
     "description": "UNESCO World Heritage site with magnificent rock-cut temples and caves.",
-    "image": "https://images.unsplash.com/photo-1587135941948-670b381f08ce?w=600&h=400&fit=crop",
-    "coordinates": { "lat": 20.0269, "lng": 75.1778 },
+    "image": "https://images.unsplash.com/photo-1609137144815-05341d41a2a9?w=600&h=400&fit=crop",
+    "coordinates": {
+      "lat": 20.0269,
+      "lng": 75.1778
+    },
     "baseBudget": 5000,
     "transportOptions": [
       {
         "mode": "Train",
         "costPerKm": 2.5,
         "durationPer100Km": 2,
-        "features": ["Direct trains"]
+        "features": [
+          "Direct trains"
+        ]
       },
       {
         "mode": "Bus",
         "costPerKm": 1.8,
         "durationPer100Km": 2.2,
-        "features": ["Regular service"]
+        "features": [
+          "Regular service"
+        ]
       }
     ],
     "detailedHighlights": [
@@ -523,38 +962,94 @@
     "id": 9,
     "name": "Mumbai",
     "location": "Mumbai, Maharashtra",
-    "category": ["city", "urban"],
-    "interests": ["Gateway of India", "Marine Drive", "Film City", "Shopping"],
+    "category": [
+      "city",
+      "urban"
+    ],
+    "interests": [
+      "Gateway of India",
+      "Marine Drive",
+      "Film City",
+      "Shopping"
+    ],
     "budget": "mid-range",
     "duration": "2-3 days",
-    "recommendedFor": ["friends", "couple"],
-    "suitableAgeGroups": ["18-30", "30-50"],
-    "suitableTravelGroups": ["Friends", "Couple"],
-    "tripTypeTags": ["Urban", "Cultural", "Shopping"],
-    "interestTags": ["Gateway of India", "Marine Drive", "Film City", "Shopping", "Food", "Nightlife"],
+    "recommendedFor": [
+      "friends",
+      "couple"
+    ],
+    "suitableAgeGroups": [
+      "18-30",
+      "30-50"
+    ],
+    "suitableTravelGroups": [
+      "Friends",
+      "Couple"
+    ],
+    "tripTypeTags": [
+      "Urban",
+      "Cultural",
+      "Shopping"
+    ],
+    "interestTags": [
+      "Gateway of India",
+      "Marine Drive",
+      "Film City",
+      "Shopping",
+      "Food",
+      "Nightlife"
+    ],
     "budgetCompatibility": "mid-range",
-    "durationCompatibility": ["2-3 Days", "3-5 Days"],
-    "moodCompatibility": ["excited", "happy", "energetic"],
-    "accessibility": ["train", "flight", "road"],
+    "durationCompatibility": [
+      "2-3 Days",
+      "3-5 Days"
+    ],
+    "moodCompatibility": [
+      "excited",
+      "happy",
+      "energetic"
+    ],
+    "accessibility": [
+      "train",
+      "flight",
+      "road"
+    ],
     "bestSeason": "Oct–May",
-    "moodTags": ["excited", "energetic"],
-    "highlights": ["Gateway of India", "Marine Drive promenade", "Elephanta Caves", "Street food"],
+    "moodTags": [
+      "excited",
+      "energetic"
+    ],
+    "highlights": [
+      "Gateway of India",
+      "Marine Drive promenade",
+      "Elephanta Caves",
+      "Street food"
+    ],
     "description": "The city that never sleeps - vibrant metropolis with iconic landmarks.",
-    "image": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=600&h=400&fit=crop",
-    "coordinates": { "lat": 19.0760, "lng": 72.8777 },
+    "image": "https://images.unsplash.com/photo-1566554278133-06278bdb6e9d?w=600&h=400&fit=crop",
+    "coordinates": {
+      "lat": 19.076,
+      "lng": 72.8777
+    },
     "baseBudget": 12000,
     "transportOptions": [
       {
         "mode": "Flight",
         "costPerKm": 5,
         "durationPer100Km": 0.5,
-        "features": ["Fast", "Direct"]
+        "features": [
+          "Fast",
+          "Direct"
+        ]
       },
       {
         "mode": "Train",
         "costPerKm": 3,
         "durationPer100Km": 1.5,
-        "features": ["Comfortable", "Scenic"]
+        "features": [
+          "Comfortable",
+          "Scenic"
+        ]
       }
     ],
     "detailedHighlights": [
@@ -576,38 +1071,90 @@
     "id": 10,
     "name": "Nashik",
     "location": "Nashik, Maharashtra",
-    "category": ["wine", "religious"],
-    "interests": ["Wine Tourism", "Grape Gardens", "Temples", "Wine Tasting"],
+    "category": [
+      "wine",
+      "religious"
+    ],
+    "interests": [
+      "Wine Tourism",
+      "Grape Gardens",
+      "Temples",
+      "Wine Tasting"
+    ],
     "budget": "mid-range",
     "duration": "1-2 days",
-    "recommendedFor": ["friends", "couple"],
-    "suitableAgeGroups": ["21-30", "30-50"],
-    "suitableTravelGroups": ["Friends", "Couple"],
-    "tripTypeTags": ["Wine Tourism", "Cultural", "Relaxing"],
-    "interestTags": ["Wine Tourism", "Grape Gardens", "Temples", "Wine Tasting", "Food"],
+    "recommendedFor": [
+      "friends",
+      "couple"
+    ],
+    "suitableAgeGroups": [
+      "21-30",
+      "30-50"
+    ],
+    "suitableTravelGroups": [
+      "Friends",
+      "Couple"
+    ],
+    "tripTypeTags": [
+      "Wine Tourism",
+      "Cultural",
+      "Relaxing"
+    ],
+    "interestTags": [
+      "Wine Tourism",
+      "Grape Gardens",
+      "Temples",
+      "Wine Tasting",
+      "Food"
+    ],
     "budgetCompatibility": "mid-range",
-    "durationCompatibility": ["1 Day", "2-3 Days"],
-    "moodCompatibility": ["happy", "romantic", "excited"],
-    "accessibility": ["road", "train"],
+    "durationCompatibility": [
+      "1 Day",
+      "2-3 Days"
+    ],
+    "moodCompatibility": [
+      "happy",
+      "romantic",
+      "excited"
+    ],
+    "accessibility": [
+      "road",
+      "train"
+    ],
     "bestSeason": "Oct–Mar",
-    "moodTags": ["happy", "romantic"],
-    "highlights": ["Wine yards", "Sula Vineyards", "Pandu Lena Caves", "Grape gardens"],
+    "moodTags": [
+      "happy",
+      "romantic"
+    ],
+    "highlights": [
+      "Wine yards",
+      "Sula Vineyards",
+      "Pandu Lena Caves",
+      "Grape gardens"
+    ],
     "description": "Wine capital of India with vineyards, temples and natural beauty.",
-    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&h=400&fit=crop",
-    "coordinates": { "lat": 19.9975, "lng": 73.7898 },
+    "image": "https://s7ap1.scene7.com/is/image/incredibleindia/1-mangi-tungi-hills-nashik-maharashtra-attr-nearby?qlt=82&ts=1726675287757",
+    "coordinates": {
+      "lat": 19.9975,
+      "lng": 73.7898
+    },
     "baseBudget": 8500,
     "transportOptions": [
       {
         "mode": "Train",
         "costPerKm": 2.2,
         "durationPer100Km": 2,
-        "features": ["Direct trains"]
+        "features": [
+          "Direct trains"
+        ]
       },
       {
         "mode": "Bus",
         "costPerKm": 1.5,
         "durationPer100Km": 2.5,
-        "features": ["Regular service"]
+        "features": [
+          "Regular service"
+        ]
       }
     ],
     "detailedHighlights": [
@@ -629,38 +1176,91 @@
     "id": 11,
     "name": "Ganpatipule",
     "location": "Ratnagiri, Maharashtra",
-    "category": ["beach", "temple"],
-    "interests": ["Beaches", "Temples", "Coconut Groves", "Seafood"],
+    "category": [
+      "beach",
+      "temple"
+    ],
+    "interests": [
+      "Beaches",
+      "Temples",
+      "Coconut Groves",
+      "Seafood"
+    ],
     "budget": "budget",
     "duration": "1-2 days",
-    "recommendedFor": ["family", "friends"],
-    "suitableAgeGroups": ["18-30", "30-50", "50+"],
-    "suitableTravelGroups": ["Family", "Friends"],
-    "tripTypeTags": ["Religious", "Beach", "Relaxing"],
-    "interestTags": ["Beaches", "Temples", "Coconut Groves", "Seafood", "Photography"],
+    "recommendedFor": [
+      "family",
+      "friends"
+    ],
+    "suitableAgeGroups": [
+      "18-30",
+      "30-50",
+      "50+"
+    ],
+    "suitableTravelGroups": [
+      "Family",
+      "Friends"
+    ],
+    "tripTypeTags": [
+      "Religious",
+      "Beach",
+      "Relaxing"
+    ],
+    "interestTags": [
+      "Beaches",
+      "Temples",
+      "Coconut Groves",
+      "Seafood",
+      "Photography"
+    ],
     "budgetCompatibility": "budget",
-    "durationCompatibility": ["1 Day", "2-3 Days"],
-    "moodCompatibility": ["calm", "spiritual", "happy"],
-    "accessibility": ["road"],
+    "durationCompatibility": [
+      "1 Day",
+      "2-3 Days"
+    ],
+    "moodCompatibility": [
+      "calm",
+      "spiritual",
+      "happy"
+    ],
+    "accessibility": [
+      "road"
+    ],
     "bestSeason": "Oct–May",
-    "moodTags": ["calm", "spiritual"],
-    "highlights": ["Ganpatipule Temple", "Prachin Konkan", "Beautiful beaches", "Coconut plantations"],
+    "moodTags": [
+      "calm",
+      "spiritual"
+    ],
+    "highlights": [
+      "Ganpatipule Temple",
+      "Prachin Konkan",
+      "Beautiful beaches",
+      "Coconut plantations"
+    ],
     "description": "Peaceful beach destination with ancient temple and pristine beaches.",
-    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&h=400&fit=crop",
-    "coordinates": { "lat": 17.1448, "lng": 73.2667 },
+    "image": "https://images.unsplash.com/photo-1583394232454-689eab640cb3?w=600&h=400&fit=crop",
+    "coordinates": {
+      "lat": 17.1448,
+      "lng": 73.2667
+    },
     "baseBudget": 6000,
     "transportOptions": [
       {
         "mode": "Bus",
         "costPerKm": 1.8,
         "durationPer100Km": 3,
-        "features": ["Scenic route"]
+        "features": [
+          "Scenic route"
+        ]
       },
       {
         "mode": "Car",
         "costPerKm": 8,
         "durationPer100Km": 2.5,
-        "features": ["Comfortable", "Flexible"]
+        "features": [
+          "Comfortable",
+          "Flexible"
+        ]
       }
     ],
     "detailedHighlights": [
@@ -682,198 +1282,1248 @@
     "id": 12,
     "name": "Kaas Plateau",
     "location": "Satara, Maharashtra",
-    "category": ["nature", "photography"],
-    "interests": ["Nature", "Photography", "Wildflowers", "Trekking"],
+    "category": [
+      "nature",
+      "photography"
+    ],
+    "interests": [
+      "Nature",
+      "Photography",
+      "Wildflowers",
+      "Trekking"
+    ],
     "budget": "budget",
     "duration": "1-2 days",
-    "recommendedFor": ["solo", "couple", "family"],
-    "suitableAgeGroups": ["18-30", "30-50", "50+"],
-    "suitableTravelGroups": ["Solo", "Couple", "Family"],
-    "tripTypeTags": ["Nature", "Photography", "Relaxing"],
-    "interestTags": ["Nature", "Photography", "Wildflowers", "Trekking"],
+    "recommendedFor": [
+      "solo",
+      "couple",
+      "family"
+    ],
+    "suitableAgeGroups": [
+      "18-30",
+      "30-50",
+      "50+"
+    ],
+    "suitableTravelGroups": [
+      "Solo",
+      "Couple",
+      "Family"
+    ],
+    "tripTypeTags": [
+      "Nature",
+      "Photography",
+      "Relaxing"
+    ],
+    "interestTags": [
+      "Nature",
+      "Photography",
+      "Wildflowers",
+      "Trekking"
+    ],
     "budgetCompatibility": "budget",
-    "durationCompatibility": ["1 Day", "2-3 Days"],
-    "moodCompatibility": ["sad", "calm", "peaceful"],
-    "accessibility": ["road"],
+    "durationCompatibility": [
+      "1 Day",
+      "2-3 Days"
+    ],
+    "moodCompatibility": [
+      "sad",
+      "calm",
+      "peaceful"
+    ],
+    "accessibility": [
+      "road"
+    ],
     "bestSeason": "Aug–Oct (flower season)",
-    "moodTags": ["sad", "calm"],
-    "highlights": ["Valley of Flowers", "Kaas Lake", "Wildflower meadows"],
+    "moodTags": [
+      "sad",
+      "calm"
+    ],
+    "highlights": [
+      "Valley of Flowers",
+      "Kaas Lake",
+      "Wildflower meadows"
+    ],
     "description": "UNESCO World Heritage site known for seasonal wildflowers and serene landscapes.",
     "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&h=400&fit=crop",
-    "coordinates": { "lat": 17.7190, "lng": 73.8204 },
+    "coordinates": {
+      "lat": 17.719,
+      "lng": 73.8204
+    },
     "baseBudget": 5000,
     "transportOptions": [
-      { "mode": "Car", "costPerKm": 7, "durationPer100Km": 2.5, "features": ["Scenic drive"] },
-      { "mode": "Bus", "costPerKm": 1.5, "durationPer100Km": 3, "features": ["Regular service"] }
+      {
+        "mode": "Car",
+        "costPerKm": 7,
+        "durationPer100Km": 2.5,
+        "features": [
+          "Scenic drive"
+        ]
+      },
+      {
+        "mode": "Bus",
+        "costPerKm": 1.5,
+        "durationPer100Km": 3,
+        "features": [
+          "Regular service"
+        ]
+      }
     ],
     "detailedHighlights": [
-      { "name": "Valley of Flowers", "duration": "3-4 hours", "cost": 0, "description": "Seasonal bloom meadows" },
-      { "name": "Kaas Lake", "duration": "1-2 hours", "cost": 0, "description": "Serene lake surrounded by hills" }
+      {
+        "name": "Valley of Flowers",
+        "duration": "3-4 hours",
+        "cost": 0,
+        "description": "Seasonal bloom meadows"
+      },
+      {
+        "name": "Kaas Lake",
+        "duration": "1-2 hours",
+        "cost": 0,
+        "description": "Serene lake surrounded by hills"
+      }
     ]
   },
   {
     "id": 13,
     "name": "Kolad",
     "location": "Raigad, Maharashtra",
-    "category": ["adventure", "nature"],
-    "interests": ["Rafting", "Adventure", "Water Sports", "Trekking"],
+    "category": [
+      "adventure",
+      "nature"
+    ],
+    "interests": [
+      "Rafting",
+      "Adventure",
+      "Water Sports",
+      "Trekking"
+    ],
     "budget": "mid-range",
     "duration": "1-2 days",
-    "recommendedFor": ["friends", "couple"],
-    "suitableAgeGroups": ["18-30", "30-50"],
-    "suitableTravelGroups": ["Friends", "Couple"],
-    "tripTypeTags": ["Adventure", "Water Sports", "Backpacking"],
-    "interestTags": ["Rafting", "Adventure", "Water Sports", "Trekking"],
+    "recommendedFor": [
+      "friends",
+      "couple"
+    ],
+    "suitableAgeGroups": [
+      "18-30",
+      "30-50"
+    ],
+    "suitableTravelGroups": [
+      "Friends",
+      "Couple"
+    ],
+    "tripTypeTags": [
+      "Adventure",
+      "Water Sports",
+      "Backpacking"
+    ],
+    "interestTags": [
+      "Rafting",
+      "Adventure",
+      "Water Sports",
+      "Trekking"
+    ],
     "budgetCompatibility": "mid-range",
-    "durationCompatibility": ["1 Day", "2-3 Days"],
-    "moodCompatibility": ["excited", "happy", "adventurous"],
-    "accessibility": ["road"],
+    "durationCompatibility": [
+      "1 Day",
+      "2-3 Days"
+    ],
+    "moodCompatibility": [
+      "excited",
+      "happy",
+      "adventurous"
+    ],
+    "accessibility": [
+      "road"
+    ],
     "bestSeason": "Jun–Sep (monsoon)",
-    "moodTags": ["excited", "adventurous"],
-    "highlights": ["Kundalika River Rafting", "Camping", "Rappelling"],
+    "moodTags": [
+      "excited",
+      "adventurous"
+    ],
+    "highlights": [
+      "Kundalika River Rafting",
+      "Camping",
+      "Rappelling"
+    ],
     "description": "Adventure hub for white-water rafting and outdoor activities.",
     "image": "https://images.unsplash.com/photo-1551632811-561732d1e306?w=600&h=400&fit=crop",
-    "coordinates": { "lat": 18.4330, "lng": 73.1116 },
+    "coordinates": {
+      "lat": 18.433,
+      "lng": 73.1116
+    },
     "baseBudget": 8000,
     "transportOptions": [
-      { "mode": "Car", "costPerKm": 8, "durationPer100Km": 2, "features": ["Flexible"] },
-      { "mode": "Bus", "costPerKm": 1.8, "durationPer100Km": 2.5, "features": ["Direct service"] }
+      {
+        "mode": "Car",
+        "costPerKm": 8,
+        "durationPer100Km": 2,
+        "features": [
+          "Flexible"
+        ]
+      },
+      {
+        "mode": "Bus",
+        "costPerKm": 1.8,
+        "durationPer100Km": 2.5,
+        "features": [
+          "Direct service"
+        ]
+      }
     ],
     "detailedHighlights": [
-      { "name": "Kundalika Rafting", "duration": "2-3 hours", "cost": 1500, "description": "Grade 2-3 white water rafting" },
-      { "name": "Camping", "duration": "Overnight", "cost": 1000, "description": "Riverside camping experience" }
+      {
+        "name": "Kundalika Rafting",
+        "duration": "2-3 hours",
+        "cost": 1500,
+        "description": "Grade 2-3 white water rafting"
+      },
+      {
+        "name": "Camping",
+        "duration": "Overnight",
+        "cost": 1000,
+        "description": "Riverside camping experience"
+      }
     ]
   },
   {
     "id": 14,
     "name": "Shirdi",
     "location": "Ahmednagar, Maharashtra",
-    "category": ["spiritual", "religious"],
-    "interests": ["Temples", "Spiritual", "Yoga", "Festivals"],
+    "category": [
+      "spiritual",
+      "religious"
+    ],
+    "interests": [
+      "Temples",
+      "Spiritual",
+      "Yoga",
+      "Festivals"
+    ],
     "budget": "budget",
     "duration": "1-2 days",
-    "recommendedFor": ["family", "solo", "couple"],
-    "suitableAgeGroups": ["18-30", "30-50", "50+"],
-    "suitableTravelGroups": ["Family", "Solo", "Couple"],
-    "tripTypeTags": ["Spiritual", "Religious", "Cultural"],
-    "interestTags": ["Temples", "Spiritual", "Yoga", "Festivals"],
+    "recommendedFor": [
+      "family",
+      "solo",
+      "couple"
+    ],
+    "suitableAgeGroups": [
+      "18-30",
+      "30-50",
+      "50+"
+    ],
+    "suitableTravelGroups": [
+      "Family",
+      "Solo",
+      "Couple"
+    ],
+    "tripTypeTags": [
+      "Spiritual",
+      "Religious",
+      "Cultural"
+    ],
+    "interestTags": [
+      "Temples",
+      "Spiritual",
+      "Yoga",
+      "Festivals"
+    ],
     "budgetCompatibility": "budget",
-    "durationCompatibility": ["1 Day", "2-3 Days"],
-    "moodCompatibility": ["calm", "stressed", "sad"],
-    "accessibility": ["road", "train"],
+    "durationCompatibility": [
+      "1 Day",
+      "2-3 Days"
+    ],
+    "moodCompatibility": [
+      "calm",
+      "stressed",
+      "sad"
+    ],
+    "accessibility": [
+      "road",
+      "train"
+    ],
     "bestSeason": "Oct–Mar",
-    "moodTags": ["calm", "stressed"],
-    "highlights": ["Sai Baba Temple", "Dwarkamai", "Chavdi"],
+    "moodTags": [
+      "calm",
+      "stressed"
+    ],
+    "highlights": [
+      "Sai Baba Temple",
+      "Dwarkamai",
+      "Chavdi"
+    ],
     "description": "Famous pilgrimage town of Sai Baba, offering peace and spiritual solace.",
-    "image": "https://images.unsplash.com/photo-1548013146-72479768bada?w=600&h=400&fit=crop",
-    "coordinates": { "lat": 19.7660, "lng": 74.4770 },
+    "image": "https://images.unsplash.com/photo-1547996160-81dfd9c9a0c9?w=600&h=400&fit=crop",
+    "coordinates": {
+      "lat": 19.766,
+      "lng": 74.477
+    },
     "baseBudget": 4000,
     "transportOptions": [
-      { "mode": "Bus", "costPerKm": 1.5, "durationPer100Km": 2.2, "features": ["Pilgrim special"] },
-      { "mode": "Train", "costPerKm": 2, "durationPer100Km": 2, "features": ["Comfortable"] }
+      {
+        "mode": "Bus",
+        "costPerKm": 1.5,
+        "durationPer100Km": 2.2,
+        "features": [
+          "Pilgrim special"
+        ]
+      },
+      {
+        "mode": "Train",
+        "costPerKm": 2,
+        "durationPer100Km": 2,
+        "features": [
+          "Comfortable"
+        ]
+      }
     ],
     "detailedHighlights": [
-      { "name": "Sai Baba Samadhi Temple", "duration": "2-3 hours", "cost": 0, "description": "Main shrine and darshan" },
-      { "name": "Dwarkamai", "duration": "1 hour", "cost": 0, "description": "Historic mosque where Sai lived" }
+      {
+        "name": "Sai Baba Samadhi Temple",
+        "duration": "2-3 hours",
+        "cost": 0,
+        "description": "Main shrine and darshan"
+      },
+      {
+        "name": "Dwarkamai",
+        "duration": "1 hour",
+        "cost": 0,
+        "description": "Historic mosque where Sai lived"
+      }
     ]
   },
   {
     "id": 15,
     "name": "Bhimashankar",
     "location": "Pune, Maharashtra",
-    "category": ["spiritual", "nature", "trekking"],
-    "interests": ["Temples", "Trekking", "Nature", "Wildlife"],
+    "category": [
+      "spiritual",
+      "nature",
+      "trekking"
+    ],
+    "interests": [
+      "Temples",
+      "Trekking",
+      "Nature",
+      "Wildlife"
+    ],
     "budget": "budget",
     "duration": "1-2 days",
-    "recommendedFor": ["solo", "friends", "family"],
-    "suitableAgeGroups": ["18-30", "30-50", "50+"],
-    "suitableTravelGroups": ["Solo", "Friends", "Family"],
-    "tripTypeTags": ["Spiritual", "Nature", "Adventure"],
-    "interestTags": ["Temples", "Trekking", "Nature", "Wildlife"],
+    "recommendedFor": [
+      "solo",
+      "friends",
+      "family"
+    ],
+    "suitableAgeGroups": [
+      "18-30",
+      "30-50",
+      "50+"
+    ],
+    "suitableTravelGroups": [
+      "Solo",
+      "Friends",
+      "Family"
+    ],
+    "tripTypeTags": [
+      "Spiritual",
+      "Nature",
+      "Adventure"
+    ],
+    "interestTags": [
+      "Temples",
+      "Trekking",
+      "Nature",
+      "Wildlife"
+    ],
     "budgetCompatibility": "budget",
-    "durationCompatibility": ["1 Day", "2-3 Days"],
-    "moodCompatibility": ["calm", "sad", "stressed"],
-    "accessibility": ["road"],
+    "durationCompatibility": [
+      "1 Day",
+      "2-3 Days"
+    ],
+    "moodCompatibility": [
+      "calm",
+      "sad",
+      "stressed"
+    ],
+    "accessibility": [
+      "road"
+    ],
     "bestSeason": "Oct–Feb",
-    "moodTags": ["calm", "sad"],
-    "highlights": ["Bhimashankar Temple", "Forest Trek", "Gupt Bhimashankar"],
+    "moodTags": [
+      "calm",
+      "sad"
+    ],
+    "highlights": [
+      "Bhimashankar Temple",
+      "Forest Trek",
+      "Gupt Bhimashankar"
+    ],
     "description": "One of the 12 Jyotirlingas with scenic forest treks and wildlife.",
-    "image": "https://images.unsplash.com/photo-1547996160-81dfd9c9a0c9?w=600&h=400&fit=crop",
-    "coordinates": { "lat": 19.0700, "lng": 73.5330 },
+    "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?w=600&h=400&fit=crop",
+    "coordinates": {
+      "lat": 19.07,
+      "lng": 73.533
+    },
     "baseBudget": 5500,
     "transportOptions": [
-      { "mode": "Car", "costPerKm": 7, "durationPer100Km": 2.2, "features": ["Ghat section"] },
-      { "mode": "Bus", "costPerKm": 1.5, "durationPer100Km": 2.8, "features": ["State transport"] }
+      {
+        "mode": "Car",
+        "costPerKm": 7,
+        "durationPer100Km": 2.2,
+        "features": [
+          "Ghat section"
+        ]
+      },
+      {
+        "mode": "Bus",
+        "costPerKm": 1.5,
+        "durationPer100Km": 2.8,
+        "features": [
+          "State transport"
+        ]
+      }
     ],
     "detailedHighlights": [
-      { "name": "Bhimashankar Jyotirlinga", "duration": "1-2 hours", "cost": 0, "description": "Sacred Shiva temple" },
-      { "name": "Forest Trek", "duration": "2-3 hours", "cost": 0, "description": "Scenic trail through sanctuary" }
+      {
+        "name": "Bhimashankar Jyotirlinga",
+        "duration": "1-2 hours",
+        "cost": 0,
+        "description": "Sacred Shiva temple"
+      },
+      {
+        "name": "Forest Trek",
+        "duration": "2-3 hours",
+        "cost": 0,
+        "description": "Scenic trail through sanctuary"
+      }
     ]
   },
   {
     "id": 16,
     "name": "Chikhaldara",
     "location": "Amravati, Maharashtra",
-    "category": ["hill-station", "wildlife", "nature"],
-    "interests": ["Wildlife", "Nature", "Waterfalls", "Photography"],
+    "category": [
+      "hill-station",
+      "wildlife",
+      "nature"
+    ],
+    "interests": [
+      "Wildlife",
+      "Nature",
+      "Waterfalls",
+      "Photography"
+    ],
     "budget": "mid-range",
     "duration": "2-3 days",
-    "recommendedFor": ["family", "couple", "friends"],
-    "suitableAgeGroups": ["18-30", "30-50", "50+"],
-    "suitableTravelGroups": ["Family", "Couple", "Friends"],
-    "tripTypeTags": ["Nature", "Relaxing", "Adventure"],
-    "interestTags": ["Wildlife", "Nature", "Waterfalls", "Photography"],
+    "recommendedFor": [
+      "family",
+      "couple",
+      "friends"
+    ],
+    "suitableAgeGroups": [
+      "18-30",
+      "30-50",
+      "50+"
+    ],
+    "suitableTravelGroups": [
+      "Family",
+      "Couple",
+      "Friends"
+    ],
+    "tripTypeTags": [
+      "Nature",
+      "Relaxing",
+      "Adventure"
+    ],
+    "interestTags": [
+      "Wildlife",
+      "Nature",
+      "Waterfalls",
+      "Photography"
+    ],
     "budgetCompatibility": "mid-range",
-    "durationCompatibility": ["2-3 Days", "1 Week"],
-    "moodCompatibility": ["calm", "happy", "excited"],
-    "accessibility": ["road"],
+    "durationCompatibility": [
+      "2-3 Days",
+      "1 Week"
+    ],
+    "moodCompatibility": [
+      "calm",
+      "happy",
+      "excited"
+    ],
+    "accessibility": [
+      "road"
+    ],
     "bestSeason": "Oct–Jun",
-    "moodTags": ["calm", "happy"],
-    "highlights": ["Melghat Tiger Reserve", "Semadoh Lake", "Panchbol Point"],
+    "moodTags": [
+      "calm",
+      "happy"
+    ],
+    "highlights": [
+      "Melghat Tiger Reserve",
+      "Semadoh Lake",
+      "Panchbol Point"
+    ],
     "description": "Only coffee-growing region in Maharashtra with wildlife sanctuary and misty hills.",
-    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&h=400&fit=crop",
-    "coordinates": { "lat": 21.3984, "lng": 77.2579 },
+    "image": "https://images.travelandleisureasia.com/wp-content/uploads/sites/2/2026/05/21122401/Chikhaldara-FI-1600x900.jpg",
+    "coordinates": {
+      "lat": 21.3984,
+      "lng": 77.2579
+    },
     "baseBudget": 9000,
     "transportOptions": [
-      { "mode": "Car", "costPerKm": 9, "durationPer100Km": 3, "features": ["Scenic"] },
-      { "mode": "Bus", "costPerKm": 2, "durationPer100Km": 3.5, "features": ["State transport"] }
+      {
+        "mode": "Car",
+        "costPerKm": 9,
+        "durationPer100Km": 3,
+        "features": [
+          "Scenic"
+        ]
+      },
+      {
+        "mode": "Bus",
+        "costPerKm": 2,
+        "durationPer100Km": 3.5,
+        "features": [
+          "State transport"
+        ]
+      }
     ],
     "detailedHighlights": [
-      { "name": "Melghat Sanctuary", "duration": "3-4 hours", "cost": 500, "description": "Tiger reserve safari" },
-      { "name": "Semadoh Lake", "duration": "2 hours", "cost": 0, "description": "Picturesque lake" }
+      {
+        "name": "Melghat Sanctuary",
+        "duration": "3-4 hours",
+        "cost": 500,
+        "description": "Tiger reserve safari"
+      },
+      {
+        "name": "Semadoh Lake",
+        "duration": "2 hours",
+        "cost": 0,
+        "description": "Picturesque lake"
+      }
     ]
   },
   {
     "id": 17,
     "name": "Murud-Janjira",
     "location": "Raigad, Maharashtra",
-    "category": ["beach", "fort", "historical"],
-    "interests": ["Forts", "Beaches", "History", "Water Sports"],
+    "category": [
+      "beach",
+      "fort",
+      "historical"
+    ],
+    "interests": [
+      "Forts",
+      "Beaches",
+      "History",
+      "Water Sports"
+    ],
     "budget": "mid-range",
     "duration": "1-2 days",
-    "recommendedFor": ["friends", "family", "couple"],
-    "suitableAgeGroups": ["18-30", "30-50", "50+"],
-    "suitableTravelGroups": ["Friends", "Family", "Couple"],
-    "tripTypeTags": ["Heritage", "Beach", "Adventure"],
-    "interestTags": ["Forts", "Beaches", "History", "Water Sports"],
+    "recommendedFor": [
+      "friends",
+      "family",
+      "couple"
+    ],
+    "suitableAgeGroups": [
+      "18-30",
+      "30-50",
+      "50+"
+    ],
+    "suitableTravelGroups": [
+      "Friends",
+      "Family",
+      "Couple"
+    ],
+    "tripTypeTags": [
+      "Heritage",
+      "Beach",
+      "Adventure"
+    ],
+    "interestTags": [
+      "Forts",
+      "Beaches",
+      "History",
+      "Water Sports"
+    ],
     "budgetCompatibility": "mid-range",
-    "durationCompatibility": ["1 Day", "2-3 Days"],
-    "moodCompatibility": ["happy", "excited", "calm"],
-    "accessibility": ["road", "ferry"],
+    "durationCompatibility": [
+      "1 Day",
+      "2-3 Days"
+    ],
+    "moodCompatibility": [
+      "happy",
+      "excited",
+      "calm"
+    ],
+    "accessibility": [
+      "road",
+      "ferry"
+    ],
     "bestSeason": "Oct–May",
-    "moodTags": ["happy", "excited"],
-    "highlights": ["Janjira Fort", "Murud Beach", "Kasa Fort"],
+    "moodTags": [
+      "happy",
+      "excited"
+    ],
+    "highlights": [
+      "Janjira Fort",
+      "Murud Beach",
+      "Kasa Fort"
+    ],
     "description": "Sea fort and beach destination with history and water activities.",
-    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&h=400&fit=crop",
-    "coordinates": { "lat": 18.2989, "lng": 72.9660 },
+    "image": "https://miro.medium.com/v2/resize:fit:1280/format:webp/0*6GMBIjlqUaoCffjA.jpg",
+    "coordinates": {
+      "lat": 18.2989,
+      "lng": 72.966
+    },
     "baseBudget": 7500,
     "transportOptions": [
-      { "mode": "Car", "costPerKm": 8, "durationPer100Km": 2.2, "features": ["Coastal drive"] },
-      { "mode": "Bus", "costPerKm": 1.8, "durationPer100Km": 2.8, "features": ["Direct"] }
+      {
+        "mode": "Car",
+        "costPerKm": 8,
+        "durationPer100Km": 2.2,
+        "features": [
+          "Coastal drive"
+        ]
+      },
+      {
+        "mode": "Bus",
+        "costPerKm": 1.8,
+        "durationPer100Km": 2.8,
+        "features": [
+          "Direct"
+        ]
+      }
     ],
     "detailedHighlights": [
-      { "name": "Janjira Fort", "duration": "2-3 hours", "cost": 50, "description": "Island fort by boat" },
-      { "name": "Murud Beach", "duration": "2-3 hours", "cost": 0, "description": "Pristine beach" }
+      {
+        "name": "Janjira Fort",
+        "duration": "2-3 hours",
+        "cost": 50,
+        "description": "Island fort by boat"
+      },
+      {
+        "name": "Murud Beach",
+        "duration": "2-3 hours",
+        "cost": 0,
+        "description": "Pristine beach"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Kashid Beach",
+    "location": "Raigad, Maharashtra",
+    "category": [
+      "beach"
+    ],
+    "interests": [
+      "Beaches",
+      "Water Sports",
+      "Photography"
+    ],
+    "budget": "budget",
+    "duration": "1 day",
+    "recommendedFor": [
+      "couple",
+      "family",
+      "friends"
+    ],
+    "suitableAgeGroups": [
+      "18-30",
+      "30-50",
+      "50+"
+    ],
+    "suitableTravelGroups": [
+      "Couple",
+      "Family",
+      "Friends"
+    ],
+    "tripTypeTags": [
+      "Relaxing",
+      "Beach",
+      "Romantic"
+    ],
+    "interestTags": [
+      "Beaches",
+      "Water Sports",
+      "Photography",
+      "Food"
+    ],
+    "budgetCompatibility": "budget",
+    "durationCompatibility": [
+      "1 Day",
+      "2-3 Days"
+    ],
+    "moodCompatibility": [
+      "happy",
+      "calm"
+    ],
+    "accessibility": [
+      "road"
+    ],
+    "bestSeason": "Oct–Feb",
+    "moodTags": [
+      "happy",
+      "calm"
+    ],
+    "highlights": [
+      "White sand beach",
+      "Water sports",
+      "Beachfront stays"
+    ],
+    "description": "Clean white-sand beach near Alibaug, calmer than touristy beaches.",
+    "image": "https://images.unsplash.com/photo-1506953823976-52e1fdc0149a?w=600&h=400&fit=crop",
+    "coordinates": {
+      "lat": 18.32,
+      "lng": 72.95
+    },
+    "baseBudget": 5000,
+    "transportOptions": [
+      {
+        "mode": "Car",
+        "costPerKm": 8,
+        "durationPer100Km": 2,
+        "features": [
+          "Flexible"
+        ]
+      },
+      {
+        "mode": "Bus",
+        "costPerKm": 1.8,
+        "durationPer100Km": 2.5,
+        "features": [
+          "Direct"
+        ]
+      }
+    ],
+    "detailedHighlights": [
+      {
+        "name": "White Sand Beach",
+        "duration": "3-4 hours",
+        "cost": 0,
+        "description": "Pristine beach for relaxation"
+      },
+      {
+        "name": "Water Sports",
+        "duration": "2-3 hours",
+        "cost": 1500,
+        "description": "Jet skiing and parasailing"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Pawna Lake Camping",
+    "location": "Lonavala, Maharashtra",
+    "category": [
+      "camping",
+      "adventure",
+      "nature"
+    ],
+    "interests": [
+      "Camping",
+      "Boating",
+      "Trekking",
+      "Photography"
+    ],
+    "budget": "mid-range",
+    "duration": "1-2 days",
+    "recommendedFor": [
+      "friends",
+      "couple"
+    ],
+    "suitableAgeGroups": [
+      "18-30",
+      "30-50"
+    ],
+    "suitableTravelGroups": [
+      "Friends",
+      "Couple"
+    ],
+    "tripTypeTags": [
+      "Adventure",
+      "Camping",
+      "Nature"
+    ],
+    "interestTags": [
+      "Camping",
+      "Boating",
+      "Trekking",
+      "Photography"
+    ],
+    "budgetCompatibility": "mid-range",
+    "durationCompatibility": [
+      "1 Day",
+      "2-3 Days"
+    ],
+    "moodCompatibility": [
+      "happy",
+      "excited"
+    ],
+    "accessibility": [
+      "road"
+    ],
+    "bestSeason": "Oct–Feb",
+    "moodTags": [
+      "happy",
+      "excited"
+    ],
+    "highlights": [
+      "Lake camping",
+      "Bonfire",
+      "Stargazing"
+    ],
+    "description": "Popular weekend camping spot on Pawna reservoir near Lonavala.",
+    "image": "https://images.unsplash.com/photo-1508873696983-2dfd5898f08b?w=600&h=400&fit=crop",
+    "coordinates": {
+      "lat": 18.65,
+      "lng": 73.5
+    },
+    "baseBudget": 4500,
+    "transportOptions": [
+      {
+        "mode": "Car",
+        "costPerKm": 8,
+        "durationPer100Km": 2,
+        "features": [
+          "Best for camping gear"
+        ]
+      },
+      {
+        "mode": "Bus",
+        "costPerKm": 2,
+        "durationPer100Km": 2.5,
+        "features": [
+          "Economical"
+        ]
+      }
+    ],
+    "detailedHighlights": [
+      {
+        "name": "Lakeside Camping",
+        "duration": "Overnight",
+        "cost": 1500,
+        "description": "Tent camping with lake views"
+      },
+      {
+        "name": "Bonfire & Stargazing",
+        "duration": "2-3 hours",
+        "cost": 500,
+        "description": "Evening bonfire under clear skies"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Della Adventure Park",
+    "location": "Lonavala, Maharashtra",
+    "category": [
+      "adventure",
+      "theme-park"
+    ],
+    "interests": [
+      "Adventure",
+      "Rides",
+      "Water Sports"
+    ],
+    "budget": "high",
+    "duration": "1 day",
+    "recommendedFor": [
+      "friends",
+      "adventure seekers"
+    ],
+    "suitableAgeGroups": [
+      "18-30",
+      "30-50"
+    ],
+    "suitableTravelGroups": [
+      "Friends",
+      "Adventure Seekers"
+    ],
+    "tripTypeTags": [
+      "Adventure",
+      "Theme Park"
+    ],
+    "interestTags": [
+      "Adventure",
+      "Rides",
+      "Water Sports"
+    ],
+    "budgetCompatibility": "high",
+    "durationCompatibility": [
+      "1 Day"
+    ],
+    "moodCompatibility": [
+      "happy",
+      "excited"
+    ],
+    "accessibility": [
+      "road"
+    ],
+    "bestSeason": "All year",
+    "moodTags": [
+      "happy",
+      "excited"
+    ],
+    "highlights": [
+      "Bungee jumping",
+      "ATV rides",
+      "Swoop swing"
+    ],
+    "description": "Large adventure park with adrenaline activities near Lonavala.",
+    "image": "https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?w=600&h=400&fit=crop",
+    "coordinates": {
+      "lat": 18.751,
+      "lng": 73.405
+    },
+    "baseBudget": 12000,
+    "transportOptions": [
+      {
+        "mode": "Car",
+        "costPerKm": 8,
+        "durationPer100Km": 1.8,
+        "features": [
+          "Convenient for groups"
+        ]
+      },
+      {
+        "mode": "Bus",
+        "costPerKm": 2,
+        "durationPer100Km": 2.2,
+        "features": [
+          "Group transport"
+        ]
+      }
+    ],
+    "detailedHighlights": [
+      {
+        "name": "Bungee Jumping",
+        "duration": "45 mins",
+        "cost": 2500,
+        "description": "150ft bungee jump"
+      },
+      {
+        "name": "ATV Ride",
+        "duration": "1 hour",
+        "cost": 1200,
+        "description": "All-terrain vehicle adventure"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Bhandardara",
+    "location": "Ahmednagar, Maharashtra",
+    "category": [
+      "nature",
+      "lakes",
+      "relaxing"
+    ],
+    "interests": [
+      "Camping",
+      "Nature",
+      "Waterfalls",
+      "Photography"
+    ],
+    "budget": "mid-range",
+    "duration": "2-3 days",
+    "recommendedFor": [
+      "family",
+      "couple",
+      "solo"
+    ],
+    "suitableAgeGroups": [
+      "18-30",
+      "30-50",
+      "50+"
+    ],
+    "suitableTravelGroups": [
+      "Family",
+      "Couple",
+      "Solo"
+    ],
+    "tripTypeTags": [
+      "Relaxing",
+      "Nature",
+      "Lakeside"
+    ],
+    "interestTags": [
+      "Camping",
+      "Nature",
+      "Waterfalls",
+      "Photography"
+    ],
+    "budgetCompatibility": "mid-range",
+    "durationCompatibility": [
+      "2-3 Days",
+      "1 Week"
+    ],
+    "moodCompatibility": [
+      "calm",
+      "sad",
+      "happy"
+    ],
+    "accessibility": [
+      "road"
+    ],
+    "bestSeason": "Nov–Feb",
+    "moodTags": [
+      "calm",
+      "sad"
+    ],
+    "highlights": [
+      "Arthur Lake",
+      "Randha Falls",
+      "Wilson Dam"
+    ],
+    "description": "Quiet lakeside town excellent for disconnecting and camping.",
+    "image": "https://images.unsplash.com/photo-1473496169904-658ba7c44d8a?w=600&h=400&fit=crop",
+    "coordinates": {
+      "lat": 19.53,
+      "lng": 73.78
+    },
+    "baseBudget": 8000,
+    "transportOptions": [
+      {
+        "mode": "Car",
+        "costPerKm": 9,
+        "durationPer100Km": 2.2,
+        "features": [
+          "Scenic drive"
+        ]
+      },
+      {
+        "mode": "Bus",
+        "costPerKm": 2.5,
+        "durationPer100Km": 3,
+        "features": [
+          "Direct"
+        ]
+      }
+    ],
+    "detailedHighlights": [
+      {
+        "name": "Arthur Lake Boating",
+        "duration": "1-2 hours",
+        "cost": 400,
+        "description": "Serene boating"
+      },
+      {
+        "name": "Randha Falls",
+        "duration": "2 hours",
+        "cost": 0,
+        "description": "Beautiful monsoon waterfall"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Tamhini Ghat",
+    "location": "Pune, Maharashtra",
+    "category": [
+      "scenic",
+      "waterfalls",
+      "drive"
+    ],
+    "interests": [
+      "Waterfalls",
+      "Photography",
+      "Nature",
+      "Trekking"
+    ],
+    "budget": "budget",
+    "duration": "1 day",
+    "recommendedFor": [
+      "friends",
+      "couple"
+    ],
+    "suitableAgeGroups": [
+      "18-30",
+      "30-50"
+    ],
+    "suitableTravelGroups": [
+      "Friends",
+      "Couple"
+    ],
+    "tripTypeTags": [
+      "Road Trip",
+      "Nature",
+      "Adventure"
+    ],
+    "interestTags": [
+      "Waterfalls",
+      "Photography",
+      "Nature",
+      "Trekking"
+    ],
+    "budgetCompatibility": "budget",
+    "durationCompatibility": [
+      "1 Day"
+    ],
+    "moodCompatibility": [
+      "calm",
+      "stressed",
+      "happy"
+    ],
+    "accessibility": [
+      "road"
+    ],
+    "bestSeason": "Jun–Sep",
+    "moodTags": [
+      "calm",
+      "stressed"
+    ],
+    "highlights": [
+      "Scenic ghat drive",
+      "Monsoon waterfalls",
+      "Photography spots"
+    ],
+    "description": "Scenic ghats drive with waterfalls and lush greenery, especially in monsoon.",
+    "image": "https://images.unsplash.com/photo-1509316785289-52f9749f3be0?w=600&h=400&fit=crop",
+    "coordinates": {
+      "lat": 18.47,
+      "lng": 73.42
+    },
+    "baseBudget": 4000,
+    "transportOptions": [
+      {
+        "mode": "Car",
+        "costPerKm": 8,
+        "durationPer100Km": 2,
+        "features": [
+          "Best for road trip"
+        ]
+      },
+      {
+        "mode": "Bike",
+        "costPerKm": 3,
+        "durationPer100Km": 1.8,
+        "features": [
+          "Scenic ride"
+        ]
+      }
+    ],
+    "detailedHighlights": [
+      {
+        "name": "Scenic Drive",
+        "duration": "2-3 hours",
+        "cost": 0,
+        "description": "Beautiful ghat road with views"
+      },
+      {
+        "name": "Waterfall Spotting",
+        "duration": "2 hours",
+        "cost": 0,
+        "description": "Multiple monsoon waterfalls"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Raigad Fort",
+    "location": "Raigad, Maharashtra",
+    "category": [
+      "fort",
+      "historical",
+      "heritage"
+    ],
+    "interests": [
+      "Forts",
+      "History",
+      "Trekking",
+      "Photography"
+    ],
+    "budget": "mid-range",
+    "duration": "1-2 days",
+    "recommendedFor": [
+      "friends",
+      "family",
+      "solo"
+    ],
+    "suitableAgeGroups": [
+      "18-30",
+      "30-50",
+      "50+"
+    ],
+    "suitableTravelGroups": [
+      "Friends",
+      "Family",
+      "Solo"
+    ],
+    "tripTypeTags": [
+      "Heritage",
+      "Adventure",
+      "Historical"
+    ],
+    "interestTags": [
+      "Forts",
+      "History",
+      "Trekking",
+      "Photography"
+    ],
+    "budgetCompatibility": "mid-range",
+    "durationCompatibility": [
+      "1 Day",
+      "2-3 Days"
+    ],
+    "moodCompatibility": [
+      "excited",
+      "happy",
+      "calm"
+    ],
+    "accessibility": [
+      "road",
+      "ropeway"
+    ],
+    "bestSeason": "Oct–Feb",
+    "moodTags": [
+      "excited",
+      "happy"
+    ],
+    "highlights": [
+      "Capital of Maratha Empire",
+      "Throne of Shivaji Maharaj",
+      "Ropeway ride"
+    ],
+    "description": "Historic hill fort and capital of Chhatrapati Shivaji Maharaj's Maratha Empire.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbQCngvurPBc8xUjMdTnUhRc_7kLRtFz48663GhW3oTFczwCgUBev26dg&s=10",
+    "coordinates": {
+      "lat": 18.234,
+      "lng": 73.44
+    },
+    "baseBudget": 6000,
+    "transportOptions": [
+      {
+        "mode": "Car",
+        "costPerKm": 8,
+        "durationPer100Km": 2.5,
+        "features": [
+          "Flexible"
+        ]
+      },
+      {
+        "mode": "Bus",
+        "costPerKm": 2,
+        "durationPer100Km": 3,
+        "features": [
+          "State transport"
+        ]
+      }
+    ],
+    "detailedHighlights": [
+      {
+        "name": "Raigad Fort Trek",
+        "duration": "3-4 hours",
+        "cost": 100,
+        "description": "Historic fort exploration"
+      },
+      {
+        "name": "Ropeway",
+        "duration": "30 mins",
+        "cost": 350,
+        "description": "Scenic ropeway to the fort"
+      }
     ]
   }
 ]

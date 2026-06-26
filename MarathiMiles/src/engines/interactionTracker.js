@@ -81,6 +81,14 @@ export const interactionTracker = {
         saveStore(data);
     },
 
+    recordTimeSpent: (id, sec) => {
+        const data = getStore();
+        initLocation(data, id);
+        data[id].totalTimeSpent += sec;
+        console.log(`[TRACKER] Recorded TIME for ${id} (+${sec.toFixed(1)}s)`);
+        saveStore(data);
+    },
+
     getData: (id) => {
         const data = getStore();
         // Safe return

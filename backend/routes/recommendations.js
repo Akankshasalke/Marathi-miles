@@ -93,8 +93,8 @@ router.post('/mood-based', async (req, res) => {
       };
     });
 
-    // Limit to top 8 recommendations for better variety (already deduplicated)
-    const topRecommendations = recommendationsWithItinerary.slice(0, 8);
+    // Limit to top recommendations (already deduplicated)
+    const topRecommendations = recommendationsWithItinerary.slice(0, 10);
 
     // Generate multi-destination itinerary when requested and duration supports it (1 Week or 2 Weeks)
     let multiDestinationItinerary = null;

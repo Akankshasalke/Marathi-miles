@@ -1,5 +1,5 @@
 // src/components/MoodRecommendation/TravelPlan.jsx - COMPREHENSIVE VERSION
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect } from 'react';
 import { 
   calculateDistance, 
   getDetailedBudget,
@@ -11,6 +11,8 @@ import {
   getLocationSource
 } from '../../utils/travelCalculations';
 import './TravelPlan.css';
+import TravelAssistant from './TravelAssistant';
+import { getPlaceImage } from '../../data/placeImages.js';
 
 // Simple function to get city name from coordinates (for Maharashtra)
 const getCityFromCoordinates = async (lat, lng) => {
@@ -24,204 +26,6 @@ const getCityFromCoordinates = async (lat, lng) => {
   }
 };
 
-// AI Assistant Component
-const AIAssistant = ({ destination, userLocation, userPreferences }) => {
-  const [messages, setMessages] = useState([
-    { id: 1, text: `Hi! I'm your travel assistant for ${destination}. Ask me anything about the place, food, festivals, or travel tips!`, sender: 'ai' }
-  ]);
-  const [input, setInput] = useState('');
-  const [isTyping, setIsTyping] = useState(false);
-  const messagesEndRef = useRef(null);
-
-  const scrollToBottom = () => {
-    messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
-  };
-
-  useEffect(() => {
-    scrollToBottom();
-  }, [messages]);
-
-  const destinationInfo = {
-    'Matheran': {
-      description: 'A beautiful hill station near Mumbai, Asia\'s only automobile-free hill station',
-      food: ['Parsi cuisine', 'Local Maharashtrian thali', 'Chicken cafreal', 'Sizzlers'],
-      festivals: ['Matheran Monsoon Festival', 'Hill Station Music Festival'],
-      attractions: ['Charlotte Lake', 'Echo Point', 'Sunset Point', 'One Tree Hill'],
-      tips: ['Wear comfortable shoes for walking', 'No vehicles allowed - use horses or walk', 'Best time: Oct-Feb'],
-      localInfo: 'Located in Raigad district, 90km from Mumbai. Altitude: 800m. Known for its toy train.',
-      weather: 'Pleasant throughout year, misty in monsoon',
-      shopping: ['Chikki (local sweet)', 'Strawberry products', 'Local handicrafts']
-    },
-    'Lonavala': {
-      description: 'Popular hill station between Mumbai and Pune, known for its waterfalls and chikki',
-      food: ['Chikki (peanut brittle)', 'Fried Maggi', 'Local corn', 'Hot chocolate'],
-      festivals: ['Monsoon Magic Festival', 'Lonavala Food Festival'],
-      attractions: ['Tiger\'s Leap', 'Bushi Dam', 'Rajmachi Fort', 'Karla Caves'],
-      tips: ['Visit during monsoon for waterfalls', 'Try different flavors of chikki', 'Wear trekking shoes for forts'],
-      localInfo: 'Located in Pune district, 106km from Mumbai. Part of Sahyadri mountain ranges.',
-      weather: 'Cool and pleasant, heavy rainfall in monsoon',
-      shopping: ['Chikki varieties', 'Chocolate fudge', 'Mapro products']
-    },
-    'Mahableshwar': {
-      description: 'Largest hill station in Maharashtra, famous for strawberries and viewpoints',
-      food: ['Strawberry with cream', 'Corn patties', 'Maple walnut fudge', 'Fresh strawberries'],
-      festivals: ['Strawberry Festival', 'Mahableshwar Monsoon Carnival'],
-      attractions: ['Arthur\'s Seat', 'Mapro Garden', 'Venna Lake', 'Pratapgad Fort'],
-      tips: ['Visit strawberry farms', 'Carry woolens in winter', 'Book accommodation in advance'],
-      localInfo: 'Located in Satara district, 270km from Mumbai. Altitude: 1,353m.',
-      weather: 'Cool throughout year, misty and romantic',
-      shopping: ['Strawberry jam', 'Honey', 'Mapro products', 'Local strawberries']
-    },
-    'Alibaug': {
-      description: 'Coastal town near Mumbai, known for beaches and historic forts',
-      food: ['Fresh seafood', 'Malvani fish curry', 'Kokum sherbet', 'Prawns fry'],
-      festivals: ['Beach Festival', 'Seafood Carnival'],
-      attractions: ['Alibaug Beach', 'Kolaba Fort', 'Kashid Beach', 'Nagaon Beach'],
-      tips: ['Enjoy water sports', 'Visit during low tide for fort access', 'Try local seafood'],
-      localInfo: 'Located in Raigad district, 95km from Mumbai via ferry or road.',
-      weather: 'Hot and humid, pleasant in winter',
-      shopping: ['Seafood pickles', 'Kokum products', 'Cashews']
-    },
-    'Pune': {
-      description: 'Cultural capital of Maharashtra, known for historical sites and educational institutions',
-      food: ['Misal Pav', 'Puran Poli', 'Bakarwadi', 'Vada Pav'],
-      festivals: ['Ganesh Chaturthi', 'Pune International Film Festival', 'Pune Festival'],
-      attractions: ['Shaniwar Wada', 'Aga Khan Palace', 'Sinhagad Fort', 'Khadakwasla Dam'],
-      tips: ['Explore old city lanes', 'Try street food', 'Visit during Ganesh festival'],
-      localInfo: 'Located 150km from Mumbai, known as Oxford of the East.',
-      weather: 'Pleasant climate, hot summers, mild winters',
-      shopping: ['Puneri pagdi', 'Chitale bakery products', 'Paithani sarees']
-    }
-  };
-
-  const handleAIResponse = (userMessage) => {
-    const lowerMessage = userMessage.toLowerCase();
-    const destInfo = destinationInfo[destination] || destinationInfo['Matheran'];
-    let response = '';
-
-    if (lowerMessage.includes('food') || lowerMessage.includes('eat') || lowerMessage.includes('restaurant')) {
-      response = `🍽️ **Food in ${destination}:**\n${destInfo.food.map(item => `• ${item}`).join('\n')}\n\n**Must Try:** ${destInfo.food[0]} is a local specialty!`;
-    } 
-    else if (lowerMessage.includes('festival') || lowerMessage.includes('event') || lowerMessage.includes('celebration')) {
-      response = `🎉 **Festivals in ${destination}:**\n${destInfo.festivals.map(fest => `• ${fest}`).join('\n')}\n\n**Best time to visit for festivals:** Monsoon and winter seasons`;
-    }
-    else if (lowerMessage.includes('attraction') || lowerMessage.includes('place') || lowerMessage.includes('visit')) {
-      response = `🏞️ **Top Attractions in ${destination}:**\n${destInfo.attractions.map(att => `• ${att}`).join('\n')}\n\n**Must Visit:** ${destInfo.attractions[0]}`;
-    }
-    else if (lowerMessage.includes('tip') || lowerMessage.includes('advice') || lowerMessage.includes('suggestion')) {
-      response = `💡 **Travel Tips for ${destination}:**\n${destInfo.tips.map(tip => `• ${tip}`).join('\n')}`;
-    }
-    else if (lowerMessage.includes('weather') || lowerMessage.includes('climate')) {
-      response = `🌤️ **Weather in ${destination}:** ${destInfo.weather}\n\n**Best Season:** October to March`;
-    }
-    else if (lowerMessage.includes('shop') || lowerMessage.includes('buy') || lowerMessage.includes('souvenir')) {
-      response = `🛍️ **Shopping in ${destination}:**\n${destInfo.shopping.map(item => `• ${item}`).join('\n')}\n\n**Local Specialties:** ${destInfo.shopping[0]}`;
-    }
-    else if (lowerMessage.includes('how') && lowerMessage.includes('reach')) {
-      response = `📍 **How to reach ${destination} from ${userLocation?.city || 'Mumbai'}:**\n• **By Road:** ${Math.round(Math.random()*200+100)}km via NH48\n• **By Train:** Local trains available to nearby stations\n• **Best Route:** Mumbai → Panvel → ${destination}\n• **Travel Time:** ${Math.round(Math.random()*4+2)}-${Math.round(Math.random()*4+5)} hours`;
-    }
-    else if (lowerMessage.includes('hotel') || lowerMessage.includes('stay') || lowerMessage.includes('accommodation')) {
-      response = `🏨 **Accommodation in ${destination}:**\n• Budget: ₹800-1500/night\n• Mid-range: ₹2000-4000/night\n• Luxury: ₹5000+/night\n\n**Booking platforms:** MakeMyTrip, Goibibo, Booking.com\n**Tip:** Book 1-2 weeks in advance for best rates`;
-    }
-    else if (lowerMessage.includes('local') || lowerMessage.includes('information')) {
-      response = `ℹ️ **About ${destination}:** ${destInfo.description}\n\n**Location:** ${destInfo.localInfo}`;
-    }
-    else {
-      const randomResponses = [
-        `I can help you with information about ${destination} including food, attractions, festivals, weather, shopping, travel tips, and more! What specifically would you like to know?`,
-        `Ask me about:\n• 🍽️ Local food specialties\n• 🏞️ Must-visit attractions\n• 🎉 Festivals and events\n• 💡 Travel tips\n• 🛍️ Shopping recommendations\n• 🌤️ Weather information`,
-        `Welcome to ${destination}! This place is known for ${destInfo.description.split(',')[0]}. What would you like to explore first?`,
-        `Need information about ${destination}? I can tell you about local culture, best places to visit, food to try, and travel advice!`
-      ];
-      response = randomResponses[Math.floor(Math.random() * randomResponses.length)];
-    }
-
-    return response;
-  };
-
-  const handleSend = () => {
-    if (!input.trim()) return;
-
-    const userMessage = input.trim();
-    setMessages(prev => [...prev, { id: Date.now(), text: userMessage, sender: 'user' }]);
-    setInput('');
-    setIsTyping(true);
-
-    setTimeout(() => {
-      const aiResponse = handleAIResponse(userMessage);
-      setMessages(prev => [...prev, { id: Date.now(), text: aiResponse, sender: 'ai' }]);
-      setIsTyping(false);
-    }, 1000);
-  };
-
-  const quickQuestions = [
-    'What are the local food specialties?',
-    'Top attractions to visit?',
-    'Any festivals happening?',
-    'Weather forecast?',
-    'Shopping recommendations?',
-    'Travel tips for this place?'
-  ];
-
-  return (
-    <div className="ai-assistant">
-      <div className="ai-header">
-        <h4>🤖 Travel Assistant for {destination}</h4>
-        <p>Ask anything about the place, food, festivals, or travel tips</p>
-      </div>
-
-      <div className="chat-messages">
-        {messages.map(msg => (
-          <div key={msg.id} className={`message ${msg.sender}`}>
-            <div className="message-content">
-              {msg.text.split('\n').map((line, i) => (
-                <React.Fragment key={i}>
-                  {line}
-                  {i < msg.text.split('\n').length - 1 && <br />}
-                </React.Fragment>
-              ))}
-            </div>
-          </div>
-        ))}
-        {isTyping && (
-          <div className="message ai">
-            <div className="typing-indicator">
-              <span></span>
-              <span></span>
-              <span></span>
-            </div>
-          </div>
-        )}
-        <div ref={messagesEndRef} />
-      </div>
-
-      <div className="quick-questions">
-        <p>Quick questions:</p>
-        <div className="quick-buttons">
-          {quickQuestions.map((question, idx) => (
-            <button key={idx} onClick={() => setInput(question)} className="quick-btn">
-              {question}
-            </button>
-          ))}
-        </div>
-      </div>
-
-      <div className="chat-input">
-        <input
-          type="text"
-          value={input}
-          onChange={(e) => setInput(e.target.value)}
-          placeholder={`Ask about ${destination}...`}
-          onKeyPress={(e) => e.key === 'Enter' && handleSend()}
-        />
-        <button onClick={handleSend} className="send-btn">
-          Send
-        </button>
-      </div>
-    </div>
-  );
-};
-
 // Main TravelPlan Component
 const TravelPlan = ({ plan, selectedPlace, onRestart, onBack, userPreferences, userLocation: propUserLocation }) => {
   const [currentTab, setCurrentTab] = useState('overview');
@@ -233,6 +37,17 @@ const TravelPlan = ({ plan, selectedPlace, onRestart, onBack, userPreferences, u
   const [hotelRecommendations, setHotelRecommendations] = useState([]);
   const [isLoadingHotels, setIsLoadingHotels] = useState(false);
   const [showAIAssistant, setShowAIAssistant] = useState(false);
+  const [pendingQuestion, setPendingQuestion] = useState(null);
+
+  const openAssistant = (question = null) => {
+    setShowAIAssistant(true);
+    if (question) setPendingQuestion(question);
+  };
+
+  const closeAssistant = () => {
+    setShowAIAssistant(false);
+    setPendingQuestion(null);
+  };
 
   console.log('🧩 TravelPlan Props:', { userPreferences, selectedPlace, plan, userLocation: propUserLocation });
 
@@ -989,23 +804,25 @@ const TravelPlan = ({ plan, selectedPlace, onRestart, onBack, userPreferences, u
   return (
     <div className="travel-plan professional">
       {/* AI Assistant Floating Button */}
-      <button 
-        className={`ai-assistant-btn ${showAIAssistant ? 'active' : ''}`}
-        onClick={() => setShowAIAssistant(!showAIAssistant)}
-      >
-        {showAIAssistant ? '✕ Close Assistant' : '🤖 Ask Travel Assistant'}
-      </button>
-
-      {/* AI Assistant Panel */}
-      {showAIAssistant && (
-        <div className="ai-assistant-panel">
-          <AIAssistant 
-            destination={placeData.name}
-            userLocation={userLocation}
-            userPreferences={userPreferences}
-          />
-        </div>
+      {!showAIAssistant && (
+        <button
+          type="button"
+          className="ai-assistant-btn"
+          onClick={() => openAssistant()}
+        >
+          🤖 Ask Travel Assistant
+        </button>
       )}
+
+      <TravelAssistant
+        isOpen={showAIAssistant}
+        onClose={closeAssistant}
+        destination={placeData.name}
+        placeData={placeData}
+        userLocation={userLocation}
+        pendingQuestion={pendingQuestion}
+        onPendingQuestionHandled={() => setPendingQuestion(null)}
+      />
 
       {/* Header */}
       <div className="plan-header">
@@ -1014,7 +831,7 @@ const TravelPlan = ({ plan, selectedPlace, onRestart, onBack, userPreferences, u
             ← Back to Places
           </button>
           <div className="nav-right">
-            <button className="ai-btn" onClick={() => setShowAIAssistant(!showAIAssistant)}>
+            <button className="ai-btn" onClick={() => openAssistant()}>
               🤖 Ask AI Assistant
             </button>
             <button className="restart-btn" onClick={onRestart}>
@@ -1026,7 +843,7 @@ const TravelPlan = ({ plan, selectedPlace, onRestart, onBack, userPreferences, u
         <h2>Your {userDuration} Travel Plan</h2>
         
         <div className="destination-header">
-          <img src={placeData.image} alt={placeData.name} className="destination-image" />
+          <img src={getPlaceImage(placeData.name, placeData.image)} alt={placeData.name} className="destination-image" />
           <div className="destination-info">
             <h3>{placeData.name}</h3>
             <p className="location">📍 {placeData.location}</p>
@@ -1143,7 +960,7 @@ const TravelPlan = ({ plan, selectedPlace, onRestart, onBack, userPreferences, u
                   <p><strong>Best Season:</strong> {placeData.bestSeason || 'October to March'}</p>
                   <p><strong>Your Location:</strong> {userLocation?.city || 'Mumbai'}, {userLocation?.state || 'Maharashtra'}</p>
                 </div>
-                <button className="ask-ai-btn" onClick={() => setShowAIAssistant(true)}>
+                <button className="ask-ai-btn" onClick={() => openAssistant()}>
                   🤖 Ask AI Assistant about this place
                 </button>
               </div>
@@ -1196,7 +1013,7 @@ const TravelPlan = ({ plan, selectedPlace, onRestart, onBack, userPreferences, u
               <button className="action-btn secondary" onClick={() => setCurrentTab('transport')}>
                 🚗 Check Transport Options
               </button>
-              <button className="action-btn tertiary" onClick={() => setShowAIAssistant(true)}>
+              <button className="action-btn tertiary" onClick={() => openAssistant()}>
                 🤖 Ask Travel Questions
               </button>
             </div>
@@ -1437,7 +1254,7 @@ const TravelPlan = ({ plan, selectedPlace, onRestart, onBack, userPreferences, u
                   <strong>Q: What amenities are important?</strong>
                   <p>A: Free WiFi, breakfast, and location are most important for most travelers.</p>
                 </div>
-                <button className="ask-more-btn" onClick={() => setShowAIAssistant(true)}>
+                <button className="ask-more-btn" onClick={() => openAssistant()}>
                   🤖 Ask more hotel questions to AI Assistant
                 </button>
               </div>
@@ -1639,37 +1456,25 @@ const TravelPlan = ({ plan, selectedPlace, onRestart, onBack, userPreferences, u
             {/* AI Assistant Integration */}
             <div className="ai-assistant-integration">
               <h4>💬 Need more specific advice?</h4>
-              <p>Ask our AI Assistant anything about {placeData.name}:</p>
+              <p>Ask our Travel Assistant anything about {placeData.name}:</p>
               <div className="quick-questions-buttons">
-                <button onClick={() => {
-                  setShowAIAssistant(true);
-                  setTimeout(() => {
-                    const event = new Event('askQuestion');
-                    event.question = 'What are the local food specialties?';
-                    window.dispatchEvent(event);
-                  }, 100);
-                }} className="quick-question-btn">
-                  🍽️ Ask about local food
+                <button type="button" onClick={() => openAssistant('What are the local food specialties?')} className="quick-question-btn">
+                  🍽️ Local food
                 </button>
-                <button onClick={() => {
-                  setShowAIAssistant(true);
-                  setTimeout(() => {
-                    const event = new Event('askQuestion');
-                    event.question = 'Top attractions to visit?';
-                    window.dispatchEvent(event);
-                  }, 100);
-                }} className="quick-question-btn">
-                  🏞️ Ask about attractions
+                <button type="button" onClick={() => openAssistant('Top attractions to visit?')} className="quick-question-btn">
+                  🏞️ Attractions
                 </button>
-                <button onClick={() => {
-                  setShowAIAssistant(true);
-                  setTimeout(() => {
-                    const event = new Event('askQuestion');
-                    event.question = 'Any festivals happening?';
-                    window.dispatchEvent(event);
-                  }, 100);
-                }} className="quick-question-btn">
-                  🎉 Ask about festivals
+                <button type="button" onClick={() => openAssistant('Any festivals happening?')} className="quick-question-btn">
+                  🎉 Festivals
+                </button>
+                <button type="button" onClick={() => openAssistant('Weather forecast?')} className="quick-question-btn">
+                  🌤️ Weather
+                </button>
+                <button type="button" onClick={() => openAssistant('How to reach this place?')} className="quick-question-btn">
+                  📍 How to reach
+                </button>
+                <button type="button" onClick={() => openAssistant('Travel tips for this place?')} className="quick-question-btn">
+                  💡 Travel tips
                 </button>
               </div>
             </div>

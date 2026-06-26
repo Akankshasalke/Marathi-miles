@@ -59,4 +59,13 @@ export const calculateAdaptiveBoosts = (locations) => {
 // Legacy stubs kept for compatibility if needed elsewhere
 export const trackClick = (id) => interactionTracker.recordClick(id);
 export const trackTime = (id, sec) => { }; // handled by timer logic now
+export const trackTimeSpent = (id, sec) => {
+    interactionTracker.recordTimeSpent(id, sec);
+};
+export const trackSkip = (id, name, reason) => {
+    interactionTracker.recordSkip(id);
+    if (name || reason) {
+        console.log(`[TRACKER] Skip event for ${id}${name ? ` (${name})` : ''}${reason ? ` reason=${reason}` : ''}`);
+    }
+};
 export const getAnalytics = () => interactionTracker.getAllData();

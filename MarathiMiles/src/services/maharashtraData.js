@@ -1,7 +1,9 @@
 // src/services/maharashtraData.js
-// Curated list of places with ACTUAL WORKING Unsplash image URLs
+// Curated list of places with unique cover images per destination
 
-export const maharashtraPlaces = [
+import { applyPlaceImages } from '../data/placeImages.js';
+
+const rawMaharashtraPlaces = [
   {
     id: 1,
     name: "Alibaug",
@@ -1342,5 +1344,7 @@ export const maharashtraPlaces = [
   ]
 }
 ];
+
+export const maharashtraPlaces = applyPlaceImages(rawMaharashtraPlaces);
 
 export default maharashtraPlaces;
